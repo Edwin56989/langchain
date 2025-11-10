@@ -1,0 +1,60 @@
+{
+  "history": [
+    {
+      "type": "human",
+      "content": "Hola, soy Edwin."
+    },
+    {
+      "type": "ai",
+      "content": "Hola Edwin, es un placer conocerte. ¿Cómo puedo ayudarte hoy?"
+    },
+    {
+      "type": "human",
+      "content": "¿Recuerdas cómo me llamo?"
+    },
+    {
+      "type": "ai",
+      "content": "Sí, Edwin. Recuerdo que tu nombre es Edwin."
+    },
+    {
+      "type": "human",
+      "content": "¿Qué hablamos antes?"
+    },
+    {
+      "type": "ai",
+      "content": "Hasta ahora, lo único que hemos hablado es que te presentaste como **Edwin**, y luego me preguntaste si recordaba tu nombre, a lo que respondí que sí."
+    },
+    {
+      "type": "human",
+      "content": "¿Qué sabes sobre mí?"
+    },
+    {
+      "type": "ai",
+      "content": "Hasta ahora, lo único que sé sobre ti es que tu nombre es **Edwin**."
+    },
+    {
+      "type": "human",
+      "content": "¿Cómo estás?"
+    },
+    {
+      "type": "ai",
+      "content": "Como modelo de lenguaje, no tengo sentimientos ni un estado de ánimo como los humanos, pero estoy funcionando perfectamente y listo para ayudarte.\n\nGracias por preguntar, Edwin. ¿Hay algo en lo que pueda asistirte ahora?"
+    },
+    {
+      "type": "human",
+      "content": "¿Qué sabes sobre mí?"
+    },
+    {
+      "type": "ai",
+      "content": "Hasta ahora, lo único que sé sobre ti es que tu nombre es **Edwin**."
+    },
+    {
+      "type": "human",
+      "content": "¿Cómo estás?"
+    },
+    {
+      "type": "ai",
+      "content": "Como te mencioné antes, Edwin, como modelo de lenguaje, no tengo sentimientos ni un estado de ánimo. Sin embargo, estoy funcionando perfectamente y listo para ayudarte.\n\nGracias de nuevo por preguntar."
+    }
+  ]
+}

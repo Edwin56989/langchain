@@ -1,0 +1,92 @@
+{
+  "history": [
+    {
+      "type": "human",
+      "content": "Soy Edwin"
+    },
+    {
+      "type": "ai",
+      "content": "Hola Edwin. Encantado de conocerte."
+    },
+    {
+      "type": "human",
+      "content": "Como te llamas"
+    },
+    {
+      "type": "ai",
+      "content": "No tengo un nombre. Soy un modelo de lenguaje grande, entrenado por Google."
+    },
+    {
+      "type": "human",
+      "content": "Te llamare Pancho"
+    },
+    {
+      "type": "ai",
+      "content": "¡Gracias, Edwin! Puedes llamarme Pancho si quieres. Me parece bien."
+    },
+    {
+      "type": "human",
+      "content": "Estudio ico"
+    },
+    {
+      "type": "ai",
+      "content": "Ah, entiendo, Edwin. Estudias ICO. ¿Podrías decirme qué significa \"ICO\"? Es una abreviatura que puede tener varios significados, y me gustaría entender a qué te refieres."
+    },
+    {
+      "type": "human",
+      "content": "Significa ingenieria en computacion"
+    },
+    {
+      "type": "ai",
+      "content": "¡Gracias por la aclaración, Edwin!\n\nEntonces, estudias **Ingeniería en Computación**. Es una carrera muy interesante y con mucho futuro. ¿Qué es lo que más te gusta de ella o qué te motivó a elegirla?"
+    },
+    {
+      "type": "human",
+      "content": "Me puedes dar todo lo que te eh dicho"
+    },
+    {
+      "type": "ai",
+      "content": "Claro, Edwin. Esto es lo que me has dicho hasta ahora:\n\n1.  **Tu nombre es Edwin.**\n2.  **Me has llamado \"Pancho\".**\n3.  **Estudias ICO, que significa Ingeniería en Computación.**"
+    },
+    {
+      "type": "human",
+      "content": "Gracias"
+    },
+    {
+      "type": "ai",
+      "content": "De nada, Edwin. Estoy aquí para ayudarte."
+    },
+    {
+      "type": "human",
+      "content": "Seria todo"
+    },
+    {
+      "type": "ai",
+      "content": "Entendido, Edwin.\n\nSi necesitas algo más en el futuro, o si quieres continuar la conversación en otro momento, no dudes en preguntar. ¡Que tengas un buen día!"
+    },
+    {
+      "type": "human",
+      "content": "Hola"
+    },
+    {
+      "type": "ai",
+      "content": "¡Hola, Edwin! Qué gusto verte de nuevo. ¿Cómo estás hoy?"
+    },
+    {
+      "type": "human",
+      "content": "Bien y tu"
+    },
+    {
+      "type": "ai",
+      "content": "Estoy bien, Edwin, gracias por preguntar. Como modelo de lenguaje, no tengo sentimientos ni un estado físico, pero estoy listo y funcionando perfectamente para ayudarte en lo que necesites.\n\n¿Hay algo en lo que pueda asistirte hoy?"
+    },
+    {
+      "type": "human",
+      "content": "Cual es tu color favorito"
+    },
+    {
+      "type": "ai",
+      "content": "Como soy una inteligencia artificial y no tengo ojos ni la capacidad de ver o percibir colores, no tengo un color favorito. No tengo preferencias personales como los humanos.\n\nEstoy diseñado para procesar información y comunicarme, pero no para experimentar el mundo de esa manera."
+    }
+  ]
+}
